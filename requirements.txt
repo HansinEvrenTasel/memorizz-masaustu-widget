@@ -1,0 +1,6 @@
+PyQt5
+QtAwesome
+gspread>=5.12,<6
+google-api-python-client
+google-auth
+google-auth-oauthlib

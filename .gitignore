@@ -1,0 +1,16 @@
+# Google anahtarları ve kişisel veriler
+credentials.json
+token.json
+settings.json
+*client_secret*.json
+assets/
+
+# Derleme çıktıları
+build/
+dist/
+__pycache__/
+*.pyc
+
+# Ortam
+.venv/
+venv/
